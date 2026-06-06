@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="./styles/styles.css" />
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <canvas id="game-canvas" width="460" height="460"></canvas>
+
+      <aside class="gui">
+        <h1>Snake Game</h1>
+        <span id="high-score">Best Score: 0</span>
+        <span id="score">Current Score: 0</span>
+
+        <ul id="mode-list">
+          <li><input type="radio" name="mode" value="Classic" /> Classic</li>
+          <li><input type="radio" name="mode" value="God" /> God</li>
+          <li><input type="radio" name="mode" value="Walls" /> Walls</li>
+          <li><input type="radio" name="mode" value="Portal" /> Portal</li>
+          <li><input type="radio" name="mode" value="Speed" /> Speed</li>
+        </ul>
+
+        <button id="play-button">Play</button>
+        <button id="exit-button">Exit</button>
+
+        <button id="menu-button" hidden>Menu</button>
+      </aside>
+    </main>
+    <div class="alert-message" hidden>
+      <p class="alert-message-text">Game over</p>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pixi.js/8.0.0/pixi.min.js"></script>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
